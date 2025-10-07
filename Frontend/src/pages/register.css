@@ -1,0 +1,118 @@
+/* Modern centered auth form */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+:root {
+    --auth-max-w: 400px;
+}
+
+.auth-page {
+    min-height: calc(100vh - 120px);
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.auth-card {
+    width: 100%;
+    max-width: var(--auth-max-w);
+    background: #ffffff;
+    border: 1px solid #eef0f4;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(16, 24, 40, 0.08), 0 4px 12px rgba(16, 24, 40, 0.06);
+    padding: 24px;
+    animation: auth-reveal .42s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.auth-title {
+    font-size: 26px;
+    font-weight: 800;
+    text-align: center;
+    margin: 6px 0 18px;
+}
+
+.auth-error {
+    color: #dc2626;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    padding: 8px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.auth-form {
+    display: grid;
+    gap: 15px;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.auth-input:focus {
+    outline: none;
+    border-color: #93c5fd;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, .25);
+}
+
+.auth-button {
+    width: 100%;
+    padding: 12px 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #2563eb, #1e4fd1);
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: .2px;
+    cursor: pointer;
+    transition: transform .12s ease, filter .12s ease, box-shadow .12s ease;
+    box-shadow: 0 10px 22px rgba(37, 99, 235, .25);
+}
+
+.auth-button:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.03);
+}
+
+.auth-button:active {
+    transform: translateY(0);
+}
+
+.auth-button:disabled {
+    background: #9ca3af;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.auth-subtle {
+    text-align: center;
+    margin-top: 12px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.auth-subtle a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.auth-subtle a:hover {
+    text-decoration: underline;
+}
+
+@keyframes auth-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
